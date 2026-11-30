@@ -1,1 +1,1 @@
-Welcome to GitHub Github Collaboration Lab
+Welcome to GitHub Collaboration Lab
